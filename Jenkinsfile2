@@ -4,6 +4,8 @@ pipeline{
         stage("A"){
             steps{
                 echo "========executing A========"
+                echo 'this is step one'
+                sh 'date'
             }
         }
         stage("B"){
